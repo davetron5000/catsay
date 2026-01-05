@@ -28,3 +28,5 @@ gem "redis"
 
 # dotenv loads environment variables from a file
 gem "dotenv"
+
+gem "rackup", "~> 2.3"
